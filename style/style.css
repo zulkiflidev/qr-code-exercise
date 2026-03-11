@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+:root {
+  --font-primary: 'Outfit', sans-serif;
+  --white: #ffffff;
+  --slate-300: #cbd5e1;
+  --slate-500: #64748b;
+  --slate-900: #0f172a;
+  --blue-500: #3b82f6;
+  --blue-600: #2563eb;
+}
+
+body {
+  background-color: var(--slate-300);
+}
+
+.main-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.white-box {
+  background-color: var(--white);
+  margin: 10% auto;
+  border-radius: 10px;
+  width: 320px;
+  height: 499px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+@media (max-width: 768px) {
+  .white-box {
+    margin: 25% auto;
+  }
+}
+
+.blue-box {
+  background-color: var(--blue-600);
+  margin: 24px auto;
+  border-radius: 10px;
+  width: 288px;
+  height: 288px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0px 16px;
+  text-align: center;
+}
+
+.text-heading {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0px;
+}
+
+.body-text {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  color: var(--slate-500);
+  margin: 16px;
+}
+
+.content-title {
+  color: var(--slate-900);
+}
